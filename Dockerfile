@@ -3,7 +3,7 @@
 ARG BUILD_VERSION=8.2.1
 
 # renovate: datasource=docker depName=anchore/syft
-FROM anchore/syft:v1.55.0@sha256:4cc92b64ca74ffca4c94d4c8fcc01f217731375300be14d0b6eeb2e82eaa110a AS sbom-generator
+FROM anchore/syft:v1.58.0@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03 AS sbom-generator
 
 FROM docker.io/bitnami/minideb:trixie as stage-0
 
